@@ -1,1 +1,1 @@
-Welcome to the hccc-fastapi-sso wiki!
+Head over to the [Authentication](https://github.com/gsinghjay/hccc-fastapi-sso/wiki/Authentication) page to see how we handle authentication when a user logs in. 
